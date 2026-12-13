@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "HowTodo247.aternos.me",
-    "port": 33211,
+    "ip": "sava12.aternos.me:36040",
+    "port": 36040,
     "version": "",
     "try-creative": false
   },
